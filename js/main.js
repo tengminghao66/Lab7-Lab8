@@ -63,15 +63,11 @@ const tourList = document.querySelector("#tourList");
 const count = document.querySelector("#count");
 
 // - Draw the cards into #tourList with map and join.
-function renderCards() {
-  tourList.innerHTML = items.map(cardHTML).join("");
-  count.textContent = `Showing ${items.length} items`;
-}
+tourList.innerHTML = items.map(cardHTML).join("");
+count.textContent = `Showing ${items.length} of ${items.length} items`;
 
-// Count the saved cards and show the number.
-function updateSavedCount() {
-  savedCount.textContent = tourList.querySelectorAll(".is-saved").length;
-}
+const savedIds = [];
+const savedCount = document.querySelector("#savedCount");
 
 // - Save buttons toggle is-saved, the text Save / Saved and aria-pressed.
 //   #savedCount always shows how many items are saved.
