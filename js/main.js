@@ -70,9 +70,7 @@ const savedCount = document.querySelector("#savedCount");
 
 // - Save buttons toggle is-saved, the text Save / Saved and aria-pressed.
 //   #savedCount always shows how many items are saved.
-tourList.addEventListener("click", event => {
-  const btn = event.target.closest(".save-btn");
-  if (!btn) return;
+
 
   const id = Number(btn.dataset.id);
   const isSaved = btn.classList.toggle("is-saved");
