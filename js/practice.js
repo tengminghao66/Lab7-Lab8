@@ -30,6 +30,7 @@ function ticketLabel(age) {
 }
 show(`Age 8: ${ticketLabel(8)}`);
 show(`Age 30: ${ticketLabel(30)}`);
+show(`Age 70: ${ticketLabel(70)}`);
 
 // Task 3: Array of places
 const places = ["Robarts Library", "MN building", "UTM Student Centre", "Davis Building", "CCT Building"];
